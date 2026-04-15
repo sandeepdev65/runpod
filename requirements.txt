@@ -1,0 +1,7 @@
+runpod
+diffusers
+transformers
+accelerate
+safetensors
+numpy
+Pillow
